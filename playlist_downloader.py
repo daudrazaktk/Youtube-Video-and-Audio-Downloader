@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-first paste this whole code into Vs code or Download this file and open in vs code then do followig steps and run it :)
+first paste this whole code into Vs code or Download this file and open in vs code then do followig steps and run it  :)
 Playlist Downloader  |  Made by Deivoho Enterprises
 -------------------------------------------------
 Paste a YouTube playlist link, pick MP4 (video) or MP3 (audio) and a quality,
